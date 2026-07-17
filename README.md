@@ -1,6 +1,7 @@
 # VASP Input Forge
 
 **A Markdown-first handbook for building and reviewing reliable VASP input files.**
+
 **一套用于构建和检查可靠 VASP 输入文件的 Markdown 优先手册。**
 
 [中文手册](./VASP-Input-Forge-CN.md) · [English Handbook](./VASP-Input-Forge%20-EN.md)
