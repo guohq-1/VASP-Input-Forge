@@ -13,9 +13,9 @@ VASP-Input-Forge 的长期目标是建立一套**人类可读、机器可检、�
 
 ## 💡 Overview | 项目简介
 
-This project is designed for VASP users and computational materials workflow developers. It consolidates scattered VASP parameter heuristics into structured rules to guide users in creating, checking, and iterating `POSCAR`, `POTCAR`, `INCAR`, and `KPOINTS` / `KSPACING` from scratch. More than just an input guide, it serves as the knowledge base for automated chemistry skills.
+This project is designed for VASP users and computational materials workflow developers. **It consolidates scattered VASP parameter heuristics into structured rules** to guide users in creating, checking, and iterating `POSCAR`, `POTCAR`, `INCAR`, and `KPOINTS` / `KSPACING` from scratch. More than just an input guide, it serves as the knowledge base for automated chemistry skills.
 
-本项目面向 VASP 用户和计算材料工作流开发者。它将分散的 VASP 参数经验整理为结构化规则，指导用户从零开始创建、检查和迭代 `POSCAR`、`POTCAR`、`INCAR` 以及 `KPOINTS` / `KSPACING`。它不仅是一份准备指南，更是自动化计算化学工具的底层知识库。
+本项目面向 VASP 用户和计算材料工作流开发者。**它将分散的 VASP 参数经验整理为结构化规则**，指导用户从零开始创建、检查和迭代 `POSCAR`、`POTCAR`、`INCAR` 以及 `KPOINTS` / `KSPACING`。它不仅是一份准备指南，更是自动化计算化学工具的底层知识库。
 
 ### Core Problems Solved | 主要解决的问题
 - **File Organization**: How to organize VASP input files based on specific task types. / *如何根据具体计算任务组织 VASP 输入文件。*
