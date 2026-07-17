@@ -197,7 +197,7 @@ Every setting must be checked against:
 * The selected PAW datasets
 * Convergence-test results
 * Available computing resources
-* 
+  
 * check_inputs.py is from https://github.com/JCLiuGroup/AI-Computational-Chemist
 
 
