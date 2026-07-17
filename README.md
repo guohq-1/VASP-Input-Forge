@@ -272,8 +272,8 @@ Technical changes should include the applicable VASP version and a reliable refe
 
 This repository is released under the [MIT License](./LICENSE).
 
-VASP Input Forge is an independent community project and is not affiliated with or endorsed by the VASP developers.
+VASP Input Handbook is an independent community project and is not affiliated with or endorsed by the VASP developers.
 
 本仓库采用 [MIT License](./LICENSE) 开源。
 
-VASP Input Forge 是独立的社区项目，与 VASP 官方开发团队不存在隶属或背书关系。
+VASP Input Handbook 是独立的社区项目，与 VASP 官方开发团队不存在隶属或背书关系。
