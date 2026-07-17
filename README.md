@@ -197,6 +197,9 @@ Every setting must be checked against:
 * The selected PAW datasets
 * Convergence-test results
 * Available computing resources
+* 
+* check_inputs.py is from https://github.com/JCLiuGroup/AI-Computational-Chemist
+
 
 所有示例均为**输入骨架**，不是可以无条件用于正式计算的通用模板。
 
@@ -208,6 +211,8 @@ Every setting must be checked against:
 * 所选 PAW 数据集
 * 收敛测试结果
 * 实际计算资源
+
+* check_inputs.py脚本来源于https://github.com/JCLiuGroup/AI-Computational-Chemist
 
 ---
 
