@@ -1,16 +1,15 @@
-# VASP Input Forge
+# VASP Input Handbook
 
 **A Markdown-first handbook for building and reviewing reliable VASP input files.**
 
 **一套用于构建和检查可靠 VASP 输入文件的 Markdown 优先手册。**
 
-[中文手册](./VASP-Input-Forge-CN.md) · [English Handbook](./VASP-Input-Forge%20-EN.md)
 
 ---
 
 ## Overview | 项目简介
 
-VASP Input Forge organizes practical VASP input knowledge into readable, reusable, and version-controllable Markdown documents.
+VASP Input Handbook organizes practical VASP input knowledge into readable, reusable, and version-controllable Markdown documents.
 
 It provides guidance for preparing and reviewing:
 
@@ -19,7 +18,7 @@ It provides guidance for preparing and reviewing:
 * `INCAR`
 * `KPOINTS` or `KSPACING`
 
-VASP Input Forge 将 VASP 输入文件相关的实践经验整理为便于阅读、复用和版本管理的 Markdown 文档。
+VASP Input Handbook 将 VASP 输入文件相关的实践经验整理为便于阅读、复用和版本管理的 Markdown 文档。
 
 本项目主要用于指导以下文件的准备与检查：
 
